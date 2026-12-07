@@ -60,6 +60,7 @@ A curated list of awesome resources related to *Soccer Analytics* in *english* a
 * [STATS PERFORM](https://www.statsperform.com/) (S+)
 * [StatsBomb](https://statsbomb.com/data/)
 * [Wyscout](https://wyscout.com/es/)
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 17M+ structured CSV datasets via REST API and MCP.
 
 ### Tracking
 * [ChyronHego](https://chyronhego.com/)
